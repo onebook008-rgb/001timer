@@ -1,0 +1,6 @@
+{
+  "name": "LED Digital Timer",
+  "description": "Precision red 7-segment LED stopwatch controlled by any keyboard key: press to start or stop, double-press to reset, with multi-device display sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
